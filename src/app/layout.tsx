@@ -6,7 +6,7 @@ const inter = Inter({ subsets: ["latin"], weight: ["300", "400", "600"], variabl
 const openSans = Open_Sans({ subsets: ["latin"], axes: ["wdth"], variable: "--font-open-sans" });
 const poppins = Poppins({ subsets: ["latin"], weight: ["300"], variable: "--font-poppins" });
 
-const siteUrl = "https://brandonhsz.xyz";
+const siteUrl = "https://brandon.topolabs.app";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),

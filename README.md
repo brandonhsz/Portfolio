@@ -18,3 +18,12 @@ pnpm typecheck
 - Projects: `src/data/projects.ts`
 - Skills: `src/data/skills.ts` (icons from `react-icons/si`)
 - Social links: `src/data/social.ts`
+
+## Deploy
+
+Hosted on Cloudflare Pages (project `brandonhsz-portfolio`) at https://brandon.topolabs.app.
+The site is a static export (`out/`):
+
+```bash
+pnpm run deploy   # next build && wrangler pages deploy
+```
