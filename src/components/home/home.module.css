@@ -151,7 +151,8 @@
   opacity: 0.8;
   padding-bottom: 5px;
   border-bottom: 2px solid var(--color-pri);
-  font-family: "Open Sans Condensed", sans-serif;
+  font-family: var(--font-open-sans), sans-serif;
+  font-stretch: 75%;
 }
 
 .home-container h2 p {
@@ -159,7 +160,7 @@
   opacity: 1;
   font-weight: 100;
   margin-top: 1px;
-  font-family: "Open Sans", sans-serif;
+  font-family: var(--font-open-sans), sans-serif;
 }
 
 .scroll-down {
@@ -265,13 +266,14 @@
     opacity: 0.8;
     padding-bottom: 5px;
     border-bottom: 2px solid var(--color-pri);
-    font-family: "Open Sans Condensed", sans-serif;
+    font-family: var(--font-open-sans), sans-serif;
+  font-stretch: 75%;
   }
 
   .home-container h2 p {
     font-size: 25px;
     font-weight: 100;
-    font-family: "Open Sans", sans-serif;
+    font-family: var(--font-open-sans), sans-serif;
   }
 }
 
@@ -350,13 +352,14 @@
     opacity: 0.8;
     padding-bottom: 5px;
     border-bottom: 2px solid var(--color-pri);
-    font-family: "Open Sans Condensed", sans-serif;
+    font-family: var(--font-open-sans), sans-serif;
+  font-stretch: 75%;
   }
 
   .home-container h2 p {
     font-size: 18px;
     font-weight: 100;
-    font-family: "Open Sans", sans-serif;
+    font-family: var(--font-open-sans), sans-serif;
   }
   .scroll-down {
     transform: rotate(90deg);
@@ -446,13 +449,14 @@
     opacity: 0.8;
     padding-bottom: 5px;
     border-bottom: 2px solid var(--color-pri);
-    font-family: "Open Sans Condensed", sans-serif;
+    font-family: var(--font-open-sans), sans-serif;
+  font-stretch: 75%;
   }
 
   .home-container h2 p {
     font-size: 18px;
     font-weight: 100;
-    font-family: "Open Sans", sans-serif;
+    font-family: var(--font-open-sans), sans-serif;
   }
 }
 

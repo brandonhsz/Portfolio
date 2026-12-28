@@ -1,16 +1,16 @@
-import styles from "./nav.module.css"
+import type { IconType } from "react-icons";
+import styles from "./nav.module.css";
 
-const Nav = ({ Component, href }) => {
+type NavProps = {
+  href: string;
+  label: string;
+  Icon: IconType;
+};
 
+export default function Nav({ href, label, Icon }: NavProps) {
   return (
-    <>
-      <a
-        href={href}
-      >
-        <Component className={`${styles.icon}`} />
-      </a>
-    </>
-  )
+    <a href={href} aria-label={label} title={label}>
+      <Icon className={styles.icon} aria-hidden />
+    </a>
+  );
 }
-
-export default Nav

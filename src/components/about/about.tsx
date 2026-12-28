@@ -1,11 +1,10 @@
+import Skills from "../skills/Skills";
 import styles from "./about.module.css";
-import Qualifications from "../qualifications/qualifications";
 
-function About() {
+export default function About() {
   return (
-    <div id="about" className={`${styles['about-container']}`}>
-      <Qualifications />
-    </div>
+    <section id="about" className={styles["about-container"]}>
+      <Skills />
+    </section>
   );
 }
-export default About;

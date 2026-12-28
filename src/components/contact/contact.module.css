@@ -13,7 +13,8 @@
 .contact-container h1 {
   margin: 0 auto;
   font-size: 22px;
-  font-family: "Open Sans Condensed";
+  font-family: var(--font-open-sans), sans-serif;
+  font-stretch: 75%;
   font-weight: 400;
   color: var(--color-pri);
 }
@@ -60,7 +61,7 @@
   display: flex;
   flex-direction: column;
   text-transform: capitalize;
-  font-family: "Open Sans";
+  font-family: var(--font-open-sans), sans-serif;
   text-align: center;
 }
 
@@ -86,7 +87,8 @@
   .contact-container h1 {
     margin: 0 auto;
     font-size: 40px;
-    font-family: "Open Sans Condensed";
+    font-family: var(--font-open-sans), sans-serif;
+  font-stretch: 75%;
     font-weight: 400;
     color: var(--color-pri);
   }
@@ -129,7 +131,7 @@
     display: flex;
     flex-direction: column;
     text-transform: capitalize;
-    font-family: "Open Sans";
+    font-family: var(--font-open-sans), sans-serif;
     text-align: center;
   }
 
@@ -156,7 +158,8 @@
   .contact-container h1 {
     margin: 0 auto;
     font-size: 20px;
-    font-family: "Open Sans Condensed";
+    font-family: var(--font-open-sans), sans-serif;
+  font-stretch: 75%;
     font-weight: 400;
     color: var(--color-pri);
   }
@@ -199,7 +202,7 @@
     display: flex;
     flex-direction: column;
     text-transform: capitalize;
-    font-family: "Open Sans";
+    font-family: var(--font-open-sans), sans-serif;
     text-align: center;
   }
 
@@ -226,7 +229,8 @@
   .contact-container h1 {
     margin: 0 auto;
     font-size: 25px;
-    font-family: "Open Sans Condensed";
+    font-family: var(--font-open-sans), sans-serif;
+  font-stretch: 75%;
     font-weight: 400;
     color: var(--color-pri);
   }
@@ -269,7 +273,7 @@
     display: flex;
     flex-direction: column;
     text-transform: capitalize;
-    font-family: "Open Sans";
+    font-family: var(--font-open-sans), sans-serif;
     text-align: center;
   }
 
@@ -296,7 +300,8 @@
   .contact-container h1 {
     margin: 0 auto;
     font-size: 22px;
-    font-family: "Open Sans Condensed";
+    font-family: var(--font-open-sans), sans-serif;
+  font-stretch: 75%;
     font-weight: 400;
     color: var(--color-pri);
   }
@@ -339,7 +344,7 @@
     display: flex;
     flex-direction: column;
     text-transform: capitalize;
-    font-family: "Open Sans";
+    font-family: var(--font-open-sans), sans-serif;
     text-align: center;
   }
 
