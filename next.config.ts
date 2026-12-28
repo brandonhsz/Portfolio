@@ -1,10 +1,12 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  // Static export served from Cloudflare Pages (see wrangler.toml).
+  output: "export",
   reactStrictMode: true,
-  poweredByHeader: false,
   images: {
-    formats: ["image/avif", "image/webp"],
+    // Pages has no Next.js image optimizer; images ship pre-sized from /public.
+    unoptimized: true,
   },
 };
 

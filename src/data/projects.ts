@@ -74,7 +74,7 @@ export const projects: Project[] = [
       "Edge-friendly SQLite storage with Drizzle and libSQL",
     ],
     stack: ["Next.js", "TypeScript", "WebLLM", "WebAuthn", "Drizzle ORM", "Radix UI"],
-    links: [{ label: "Live demo", href: "https://novel-reader-pwa.vercel.app", kind: "live" }],
+    links: [{ label: "Live demo", href: "https://novel.topolabs.app", kind: "live" }],
     isPrivate: true,
     accent: { from: "#f472b6", to: "#8b5cf6" },
   },

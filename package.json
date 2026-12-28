@@ -8,7 +8,8 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint .",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "deploy": "next build && wrangler pages deploy"
   },
   "dependencies": {
     "@tsparticles/react": "^4.6.0",
