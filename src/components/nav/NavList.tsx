@@ -1,28 +1,23 @@
-import styles from "./nav.module.css";
 import { AiOutlineCode, AiOutlineHome, AiOutlineUser } from "react-icons/ai";
 import { BiMessageRoundedDots } from "react-icons/bi";
 import { BsArrowDownCircle } from "react-icons/bs";
 import Nav from "./Nav";
+import styles from "./nav.module.css";
 
-function Navbar() {
+const navLinks = [
+  { href: "#home", label: "Home", Icon: AiOutlineHome },
+  { href: "#about", label: "Skills", Icon: AiOutlineUser },
+  { href: "#projects", label: "Projects", Icon: AiOutlineCode },
+  { href: "#contact", label: "Contact", Icon: BiMessageRoundedDots },
+  { href: "#footer", label: "Go to bottom", Icon: BsArrowDownCircle },
+];
 
-  const navLinks = [
-    { href: "#home", Component: AiOutlineHome },
-    { href: "#about", Component: AiOutlineUser },
-    { href: "#projects", Component: AiOutlineCode },
-    { href: "#contact", Component: BiMessageRoundedDots },
-    { href: "#footer", Component: BsArrowDownCircle }
-  ]
-
+export default function Navbar() {
   return (
-    <div className={styles.navigation}>
-      {
-        navLinks.map(({ href, Component }) => (
-          <Nav key={href} href={href} Component={Component} />
-        ))
-      }
-    </div>
+    <nav className={styles.navigation} aria-label="Sections">
+      {navLinks.map((link) => (
+        <Nav key={link.href} {...link} />
+      ))}
+    </nav>
   );
 }
-
-export default Navbar;

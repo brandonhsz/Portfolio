@@ -11,7 +11,8 @@
 }
 
 .container.footer-container h1 {
-  font-family: "Open Sans Condensed", sans-serif;
+  font-family: var(--font-open-sans), sans-serif;
+  font-stretch: 75%;
   font-weight: 100;
   font-size: 25px;
   margin: 0 auto;
@@ -19,8 +20,9 @@
   text-transform: capitalize;
 }
 
-.container.footer-container h2 {
-  font-family: "Open Sans Condensed";
+.container.footer-container .scroll-up {
+  font-family: var(--font-open-sans), sans-serif;
+  font-stretch: 75%;
   font-weight: 100;
   font-size: 20px;
   margin-top: 15px;
@@ -33,7 +35,7 @@
   padding: 10px 20px;
   border-radius: 5px;
 }
-.container.footer-container h2:hover {
+.container.footer-container .scroll-up:hover {
   background-color: rgba(0, 0, 0, 0.068);
 }
 

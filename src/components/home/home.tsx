@@ -1,48 +1,44 @@
-import styles from './home.module.css';
-import Buttons from '../button/button';
-import { BsMouse } from 'react-icons/bs';
-import { AiFillHeart } from 'react-icons/ai';
+import Image from "next/image";
+import { AiFillHeart } from "react-icons/ai";
+import { BsMouse } from "react-icons/bs";
+import Buttons from "../button/button";
+import styles from "./home.module.css";
 
-
-
-function Home() {
+export default function Home() {
   return (
-    <div id='home' className={`${styles["home-container"]}`}>
-      <div className={`${styles.logo}`}>
-        <div className={`${styles["hover-show"]}`}>
-          <span className={`${styles.circle}`}></span>
-          <span className={`${styles.circle}`}></span>
-          <span className={`${styles.circle}`}></span>
-          <span className={`${styles.circle}`}></span>
-          <span className={`${styles.circle}`}></span>
-          <span className={`${styles.circle}`}></span>
-          <span className={`${styles.circle}`}></span>
-          <span className={`${styles.circle}`}></span>
+    <section id="home" className={styles["home-container"]}>
+      <div className={styles.logo}>
+        <div className={styles["hover-show"]} aria-hidden>
+          {Array.from({ length: 8 }, (_, i) => (
+            <span key={i} className={styles.circle} />
+          ))}
         </div>
 
-        <img src={"https://firebasestorage.googleapis.com/v0/b/portfolio-49ae3.appspot.com/o/271259389_5158580550852861_2439299164035900263_n.jpg?alt=media&token=c09ef581-4df2-4c8c-b46b-642e6cfc6953"} alt='My Photo' />
-
+        <Image src="/profile.jpg" alt="Brandon Hernández" width={300} height={300} priority />
       </div>
 
-      <a href='#footer' className={`${styles['scroll-down']}`}>
+      <a href="#footer" className={styles["scroll-down"]}>
         <hr />
         <h5>scroll down</h5>
-        <BsMouse className={`${styles.scroll}`} />
+        <BsMouse className={styles.scroll} aria-hidden />
         <hr />
       </a>
 
       <h2>
         <span>About Me</span> <br />
-        <p className={`${styles.description}`}>
-          Hi i&apos;m Brandon, I&apos;m a Communications and electronics student and i love all about web development, IOT, embedded systems.
+        <p className={styles.description}>
+          Hi, I&apos;m Brandon. I&apos;m a full-stack developer with a background in communications and
+          electronics. Lately I build developer tools and AI agent workflows, real-time web apps and native
+          desktop utilities.
         </p>
 
-        <p className={`${styles.description2} flex`}>ELECTRONICS+PROGRAMMING ==&ensp;<AiFillHeart /> </p>
+        <p className={`${styles.description2} flex`}>
+          ELECTRONICS+PROGRAMMING ==&ensp;
+          <AiFillHeart aria-label="love" />
+        </p>
       </h2>
 
       <Buttons />
-    </div>
+    </section>
   );
 }
-
-export default Home;

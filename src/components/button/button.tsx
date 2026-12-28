@@ -1,16 +1,14 @@
 import styles from "./button.module.css";
 
-function Buttons() {
+export default function Buttons() {
   return (
-    <div className={`${styles['button-container']}`}>
-      <a href="#about" className={`${styles.btn} ${styles.pri}`}>
-        Learn more
+    <div className={styles["button-container"]}>
+      <a href="#projects" className={`${styles.btn} ${styles.pri}`}>
+        See my work
       </a>
       <a href="#contact" className={`${styles.btn} ${styles.sec}`}>
-        You Like It?
+        Get in touch
       </a>
     </div>
   );
 }
-
-export default Buttons;

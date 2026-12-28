@@ -1,8 +1,8 @@
-import styles from './header.module.css';
+import styles from "./header.module.css";
 
-function Header() {
+export default function Header() {
   return (
-    <div id='home' className={`${styles.container} ${styles["header-container"]} `}>
+    <header className={`${styles.container} ${styles["header-container"]}`}>
       <h3>
         <p>
           I<span>&apos;</span>m
@@ -10,7 +10,6 @@ function Header() {
         Brandon
       </h3>
       <h2>Full-Stack Developer</h2>
-    </div>
+    </header>
   );
 }
-export default Header;

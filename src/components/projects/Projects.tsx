@@ -1,32 +1,28 @@
+import { projects } from "@/data/projects";
+import ProjectCard from "./ProjectCard";
 import styles from "./projects.module.css";
-import Project from "./Project"
-import { Context } from "../../context/api.context";
-import { useContext } from "react";
 
-const Projects = () => {
-
-  const { projects: projectsList } = useContext(Context);
-
+export default function Projects() {
   return (
-    <div id="projects" className={` mx-16 ${styles['projects-container']}`}>
-      <h1 className={`${styles['project-txt']}`}>Projects</h1>
+    <section id="projects" className={styles.section} aria-labelledby="projects-title">
+      <header className={styles.intro}>
+        <p className={styles.eyebrow}>Selected work · 2026</p>
+        <h2 id="projects-title" className={styles.title}>
+          Projects
+        </h2>
+        <p className={styles.lead}>
+          Things I have designed, built and shipped recently: from developer tooling for AI coding agents to
+          full-stack products with on-device AI and compliance tooling.
+        </p>
+      </header>
 
-      {
-        projectsList.map(project => (
-          <Project
-            key={project.projectName}
-            projectName={project.projectName}
-            projectDescription={project.projectDescription}
-            projectDate={project.projectDate}
-            projectImage={project.projectImage}
-            projectLink={project.projectLink}
-          />
-        ))
-      }
-
-
-    </div>
+      <ul className={styles.grid}>
+        {projects.map((project) => (
+          <li key={project.slug} className={project.featured ? styles.featured : undefined}>
+            <ProjectCard project={project} />
+          </li>
+        ))}
+      </ul>
+    </section>
   );
-};
-
-export default Projects;
+}
