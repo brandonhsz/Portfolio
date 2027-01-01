@@ -38,3 +38,21 @@
   font-size: 14px;
   text-align: center;
 }
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+  max-width: 1000px;
+  margin: 0 auto 2.5rem;
+  list-style: none;
+}
+
+.tag {
+  padding: 0.5rem 1.1rem;
+  border-radius: 999px;
+  font-size: 14px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
